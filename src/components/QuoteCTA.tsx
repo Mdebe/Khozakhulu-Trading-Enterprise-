@@ -1,0 +1,2 @@
+import { ArrowRight } from 'lucide-react';
+export default function QuoteCTA() { return <section className="section"><div className="container"><div className="cta-panel"><div><div className="eyebrow">Let's work together</div><h2>Have a project or service requirement?</h2><p>Speak to Khozakhulu Trading Enterprise about your construction, sanitation, cleaning or supply requirements.</p></div><a className="btn btn-dark" href="/contact">Contact us <ArrowRight size={17}/></a></div></div></section>; }
