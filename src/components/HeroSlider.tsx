@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 
 const slides = [
   {
-    image: '/hero-banner.webp',
+    image: '/hero.jpg',
     alt: 'Khozakhulu Trading Enterprise mobile toilet facilities',
     eyebrow: 'Construction • Sanitation • Supply & Delivery',
     title: <>Building <span>brilliance.</span><br />Supplying solutions.</>,
@@ -19,7 +19,7 @@ const slides = [
     text: 'Practical construction and general building support for residential, commercial and infrastructure requirements.',
   },
   {
-    image: '/sanitation.jpg',
+    image: '/hero2.jpg',
     alt: 'Khozakhulu sanitation services',
     eyebrow: 'Sanitation & Mobile Toilets',
     title: <>Clean spaces.<br /><span>Reliable sanitation.</span></>,
