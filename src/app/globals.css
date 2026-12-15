@@ -70,9 +70,9 @@ a{
 }
 
 .brand img{
-  height:62px;
-  width:110px;
-  object-fit:cover;
+  height:92px;
+  width:116px;
+  object-fit:fill;
   object-position:left center;
   border-radius:8px;
 }
@@ -843,8 +843,8 @@ a{
 }
 
 .footer-logo{
-  height:70px;
-  width:125px;
+  height:117px;
+  width:129px;
   object-fit:cover;
   object-position:left center;
   border-radius:8px;
@@ -1028,8 +1028,8 @@ a{
   }
 
   .brand img{
-    width:105px;
-    height:58px;
+    width:120px;
+    height:94px;
   }
 
   .hero h1{

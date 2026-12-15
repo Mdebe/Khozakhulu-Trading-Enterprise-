@@ -8,9 +8,7 @@ export default function Home() {
   return <main>
     <HeroSlider />
 
-    <section className="banner-strip">
-      <div className="container banner-frame"><img src="/hero-banner.webp" alt="Khozakhulu Trading Enterprise promotional banner"/></div>
-    </section>
+     
 
     <section className="section grid-bg"><div className="container split">
       <div className="image-card"><img src="/sanitation.jpg" alt="Khozakhulu sanitation service"/></div>
